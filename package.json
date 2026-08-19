@@ -1,0 +1,34 @@
+{
+  "name": "scrapboard-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ScrapBoard - Trello-Style Kanban Web Application with Drag-and-Drop & Fractional Indexing",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "test": "cd backend && npm test",
+    "prisma:generate": "cd backend && npx prisma generate",
+    "prisma:migrate": "cd backend && npx prisma migrate dev",
+    "prisma:seed": "cd backend && npm run prisma:seed",
+    "build": "cd backend && npm install && npx prisma generate && cd ../frontend && npm install && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "kanban",
+    "trello",
+    "dnd-kit",
+    "drag-and-drop",
+    "fractional-indexing",
+    "prisma",
+    "postgresql",
+    "react",
+    "express"
+  ],
+  "author": "SAI VENKATESH",
+  "license": "MIT"
+}
